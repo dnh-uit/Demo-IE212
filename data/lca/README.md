@@ -5,7 +5,7 @@ Thư mục này lưu trữ dữ liệu LCA đã tiền xử lý dạng `.parquet
 * **`stream/`**: Tập dữ liệu kiểm thử luồng gồm **41.525 hồ sơ tuyển dụng ngành AI (FY2026)** dùng để phát vào Kafka qua `producer_demo.py` (demo trực tiếp) và `producer.py` (đo thông lượng).
 * **`train/`** *(nếu cần huấn luyện lại)*: Dữ liệu huấn luyện giai đoạn FY2020–2025.
 
-👉 **Tải tệp `datasets.zip` tại:** [Link Google Drive Demo IE212](<LINK_GOOGLE_DRIVE_CUA_BAN>)
+👉 **Tải tệp `datasets.zip` tại:** [Link Google Drive Demo IE212](https://drive.google.com/file/d/1KzDjxVHYZtsS5IdID7FPgdS3hTKsHznB/view?usp=sharing)
 
 ## Cách giải nén
 Đặt `datasets.zip` ở thư mục gốc `Demo-IE212/` và chạy:
