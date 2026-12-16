@@ -28,7 +28,7 @@ Streamlit Dashboard (http://localhost:8501)
 ### Công nghệ & Tối ưu chính
 * **Lưu trữ phân tán (HDFS):** Quản lý tập trung dữ liệu luồng đầu vào (`/lca/stream`), phiên bản trọng số 6 mô hình (`/models/<tên_mô_hình>/demo`), checkpoint (`/lca/checkpoints/stream`) và kết quả dự đoán đầu ra (`/lca/predictions`).
 * **Hàng đợi thông điệp (Apache Kafka):** Topic `lca-stream` chia 2 partitions để phân tải song song xuống 2 Spark Workers.
-* **Xử lý song song (Apache Spark 3.5):** Nâng cấp từ `stream_job.py` (`toPandas()` trên Driver) lên `stream_job_parallel.py` (`mapInPandas()` + Apache Arrow + cache mô hình trên RAM Worker qua `builtins`), giúp các mô hình nặng như XGBoost (`model.ubj`) hay Random Forest (`model.joblib`) chỉ cần nạp 1 lần duy nhất ở batch đầu tiên.
+* **Xử lý song song (Apache Spark 3.5):** Sử dụng `stream_job_parallel.py` (`mapInPandas()` + Apache Arrow + cache mô hình trên RAM Worker qua `builtins`), giúp các mô hình nặng như XGBoost (`model.ubj`) hay Random Forest (`model.joblib`) chỉ cần nạp 1 lần duy nhất ở batch đầu tiên.
 * **Giao diện trực quan (Streamlit):** Chọn và chuyển đổi linh hoạt giữa 6 mô hình ngay trên trình duyệt, tự động dọn dữ liệu mô hình cũ và đặt lại vị trí phát từ đầu khi đổi mô hình, phát nối tiếp trong cùng phiên mô hình và theo dõi trực tiếp KPI, biểu đồ lương thực tế vs. dự đoán cùng độ trễ End-to-End.
 
 ---
