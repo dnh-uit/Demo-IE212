@@ -2,7 +2,7 @@
 
 Các tệp trọng số mô hình có dung lượng lớn (vượt giới hạn 100 MB/tệp của GitHub) nên được lưu trên Google Drive.
 
-👉 **Tải tệp `models.zip` tại:** [Link Google Drive Demo IE212](<LINK_GOOGLE_DRIVE_CUA_BAN>)
+👉 **Tải tệp `models.zip` tại:** [Link Google Drive Demo IE212](https://drive.google.com/file/d/1Juc9zfRKmkPYSizRPzubQJnidoatBBqY/view?usp=drive_link)
 
 ## Cách giải nén
 Đặt `models.zip` ở thư mục gốc `Demo-IE212/` và chạy:
