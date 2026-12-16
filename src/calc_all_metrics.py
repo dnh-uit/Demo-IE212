@@ -1,16 +1,5 @@
 """ Tổng hợp bảng độ trễ (TB, p95) và thông lượng thực tế từ kết quả đo streaming.
 
-Cấu trúc thư mục đầu vào (mặc định data/bench_results/):
-  data/bench_results/
-    ├── xgboost_rate10/   (*.parquet kéo từ /lca/predictions)
-    ├── xgboost_rate50/
-    ├── xgboost_rate200/
-    ├── xgboost_rate1000/
-    └── xgboost_rate0/
-
-Chạy từ thư mục gốc đồ án (E:\IE212):
-  python src/calc_all_metrics.py
-  python src/calc_all_metrics.py data/bench_results
 """
 
 import sys
