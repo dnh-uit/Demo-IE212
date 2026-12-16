@@ -66,7 +66,7 @@ Demo-IE212/
 
 Do các tệp trọng số mô hình (riêng `xgb/model.ubj` ~1.45 GB, `rf/model.joblib` ~193 MB), tập dữ liệu và môi trường Python vượt quá giới hạn 100 MB/tệp của GitHub, phần dữ liệu nặng được lưu tại Google Drive:
 
-👉 **Link tải dữ liệu & mô hình:** [Tải gói tài nguyên Demo IE212 tại đây]([<LINK_GOOGLE_DRIVE_CUA_BAN>](<https://drive.google.com/drive/folders/1r711e2cMxeBWGskzTpRgTmk-SqxX34Iu?usp=sharing>)
+👉 **Link tải dữ liệu & mô hình:** [Tải gói tài nguyên Demo IE212 tại đây]([<LINK_GOOGLE_DRIVE_CUA_BAN>](<https://drive.google.com/drive/folders/1r711e2cMxeBWGskzTpRgTmk-SqxX34Iu?usp=sharing>))
 
 Gói tài nguyên gồm 3 tệp nén:
 1. `models.zip` $\rightarrow$ giải nén vào `data/models/` (chi tiết tại `data/models/README.md`).
